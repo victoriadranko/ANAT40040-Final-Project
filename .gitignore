@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# RStudio and R session files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# large objects recreated by the scripts
+results/
+
+# raw cBioPortal data (~2.8 GB), download separately (see README)
+brca_tcga_pan_can_atlas_2018
+brca_metabric
+
+# files created when running or downloading
+Rplots.pdf
+*.log
+*.tar.gz
+*.swp
